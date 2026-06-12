@@ -34,7 +34,7 @@ Mass of stand for the model = 347g
 
 Mass of balls = 5g   
 
-Total Mass of bot = 3070 g = 4.195 kg
+Total Mass of model = 3070 g = 4.195 kg
 
 Total force = 4.195 x 9.8 = 41.08 N
 
