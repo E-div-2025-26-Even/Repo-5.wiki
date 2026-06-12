@@ -1,8 +1,8 @@
 Mass of one DC motor = 135 g
 
-Total Motors Used = 4
+Total Motors Used = 5
 
-Total mass of motors = 288g
+Total mass of motors = 423g
 
 Mass of Ball dispenser = 30g
 
@@ -10,43 +10,51 @@ Mass of Box  dispenser = 208g
 
 Mass of conveyor belt = 1200g
 
-Mass of ESP32 + Motor driver + 2 Buck converter + Sensors = 250g
+Mass of  breadboard+ Arduino uno + 2 IR sensors = 88g
 
-Water Pump = 84g
+Mass of base = 284g
 
 Mass of battery = 110g
 
-Mass of gears = 220g
+Mass of dispensing plates = 1.85g
 
-Mass of chains = 354g
+Mass of box dispensing mechanism = 18g
 
-Mass of Tank = 150g
+Mass of box dispensing mechanism stand = 25.6g
 
-Total Mass of bot = 3070 g = 3.07 kg
+Mass of box receiving stand = 25.6g
 
-Total force = 3.07 x 9.8 = 30.08 N
+Mass of 4 Boxes =120g
 
-Radius 1 : 0.04m
+Mass of  dispensing plates holder =112g
 
-Torque 1 = 0.04 x 30.08 = 1.203 N-m
+Mass of ball dispensing mechanism stand = 114g
 
-Radius 2 : 0.07m
+Mass of stand for the model = 347g
 
-Torque 2 = 0.07 x 3.08 = 2.1056 N-m
+Mass of balls = 5g   
 
-Total Torque = 3.3088 N-m
+Total Mass of bot = 3070 g = 4.195 kg
+
+Total force = 4.195 x 9.8 = 41.08 N
+
+Radius 1 : 0.05m
+
+Torque 1 = 0.05 x 41.08 = 2.054 N-m
+
+Total Torque = 2.054 N-m
 
 Including factor of safety (F.O.S = 1.5)
 
 TOTAL TORQUE REQUIRED =
 
-3.3088 x 1.5
+2.054 x 1.5
 
-= 4.9632 N-m
+= 3.081 N-m
 
 Therefore
 
-The motor selected is 12 volt gear DC motor which produces nearly 5 N-m TORQUE and has current rating of 6.5 A
+The motor selected is 12 volt gear DC motor which produces nearly 3 N-m TORQUE and has current rating of 6.5 A
 
 Battery Selection
 12 volt battery consisting of 4 cells is used.
