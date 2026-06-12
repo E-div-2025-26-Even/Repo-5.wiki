@@ -1,14 +1,14 @@
-Mass of one DC motor = 120 g
+Mass of one DC motor = 135 g
 
-Total Motors Used = 8
+Total Motors Used = 4
 
-Total mass of motors = 960g
+Total mass of motors = 288g
 
-Mass of top and bottom plates = 726g
+Mass of Ball dispenser = 30g
 
-Mass of side plates = 140.2g
+Mass of Box  dispenser = 208g
 
-Mass of front and back = 76.4g
+Mass of conveyor belt = 1200g
 
 Mass of ESP32 + Motor driver + 2 Buck converter + Sensors = 250g
 
